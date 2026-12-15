@@ -1,0 +1,20 @@
+{
+  "name": "goose3",
+  "package": "goose3",
+  "version": "1.0.0",
+  "title": "مكتبة goose3 للغة APL",
+  "description": "مكتبة goose3 للغة APL. كلمات عربية للغة APL تلف حزمة goose3.",
+  "entry": "goose3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "goose3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "goose3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-goose3"
+}
